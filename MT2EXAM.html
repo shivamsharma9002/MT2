@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shivam Sharma's student web design portfolio.">
+  <title>Shivam Sharma | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="portfolio">
+    <header class="site-header" id="home">
+      <div class="brand">
+        <h1>SHIVAM SHARMA <span aria-hidden="true">|</span> Portfolio</h1>
+        <p>Web Design Student <span aria-hidden="true">&bull;</span> Learner <span aria-hidden="true">&bull;</span> Technology Enthusiast</p>
+      </div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about-card" id="about" aria-labelledby="about-title">
+        <div class="portrait" role="img" aria-label="Illustrated profile portrait">
+          <span class="portrait-head" aria-hidden="true"></span>
+          <span class="portrait-body" aria-hidden="true"></span>
+        </div>
+        <div class="about-copy">
+          <h2 id="about-title">About Me</h2>
+          <p>Hello! I am Shivam, a first-year B.Tech student learning how to create clear, accessible, and responsive web pages with HTML and CSS.</p>
+          <p>I enjoy turning ideas into simple websites and learning version control with Git and GitHub.</p>
+        </div>
+      </section>
+
+      <section class="content-section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical Skills</h2>
+        <ul class="skill-list">
+          <li class="skill-html">HTML</li>
+          <li class="skill-css">CSS</li>
+          <li class="skill-flex">Flexbox</li>
+          <li class="skill-git">Git &amp; GitHub</li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Academic Projects</h2>
+        <div class="project-list">
+          <article class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive webpage introducing my background, skills, projects, and contact details using HTML and CSS.</p>
+          </article>
+          <article class="project-card">
+            <h3>Class Timetable</h3>
+            <p>An accessible class schedule made with HTML table headings, captions, and structured rows.</p>
+          </article>
+          <article class="project-card">
+            <h3>Campus Links Page</h3>
+            <p>A simple navigation page using semantic HTML, lists, hyperlinks, and responsive CSS styling.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p>Location: Ghaziabad, India</p>
+        <p class="contact-note">Replace the sample email with your own contact information.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Shivam Sharma <span aria-hidden="true">&bull;</span> Personal Portfolio</p>
+    </footer>
+  </div>
+</body>
+</html>
